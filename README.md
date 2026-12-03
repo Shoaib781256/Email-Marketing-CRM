@@ -36,7 +36,6 @@ A CRM-integrated **Email Marketing Module** built with **Laravel 13**, supportin
 - MySQL / MariaDB or SQLite
 
 ---
-
 ## Installation & Setup
 
 1. **Clone the repository**
@@ -61,10 +60,13 @@ A CRM-integrated **Email Marketing Module** built with **Laravel 13**, supportin
    - Update `DB_*` for MySQL (or use SQLite).
    - Update `MAIL_*` for SMTP (e.g., Gmail App Password with `MAIL_SCHEME=smtp`, `MAIL_PORT=587`).
 
-5. **Run migrations**
-   ```bash
-   php artisan migrate
-   ```
+5. **Set up the Database**
+   - **Option A (Migrations):**
+     ```bash
+     php artisan migrate
+     ```
+   - **Option B (Import included MySQL dump):**
+     Create an empty MySQL database named `em_crm` and import `database/em_crm.sql` via phpMyAdmin (**Import** tab).
 
 ---
 
@@ -73,14 +75,26 @@ A CRM-integrated **Email Marketing Module** built with **Laravel 13**, supportin
 Open 3 terminals in the project directory:
 
 ```bash
+
 # 1. Web server
+
+
 php artisan serve
 
+
+
 # 2. Queue worker (for bulk email sending)
+
+
 php artisan queue:work
 
+
+
 # 3. Scheduler (for scheduled campaigns)
+
+
 php artisan schedule:work
+
 ```
 
 ---
@@ -88,5 +102,7 @@ php artisan schedule:work
 ## Testing
 
 ```bash
+
 php artisan test
+
 ```
