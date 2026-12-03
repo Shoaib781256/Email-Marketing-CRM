@@ -10,20 +10,25 @@ A CRM-integrated **Email Marketing Module** built with **Laravel 13**, supportin
   - Multi-company isolation (`companies`, `users`, `contacts`, `leads`, `email_suppressions`)
   - Role-based access control: **Admin**, **Marketer**, and **Viewer** (reports-only)
   - Admin **Team Users** management (`/team-users`)
+
 - **Email Template Management**
   - Create, edit, archive/restore, delete, and preview templates
   - Visual & HTML Source editor with image uploads and dynamic variables (`{{contact_name}}`, `{{contact_email}}`, `{{company_name}}`)
   - Send test emails directly from template preview
+
 - **Email Campaign Management**
   - Select recipients from CRM Contacts, CRM Leads, CSV upload (`name,email,company_name`), or manual entry
   - Automatic email validation, deduplication, and exclusion of unsubscribed/suppressed recipients
   - Save as draft, send immediately, or schedule for future delivery
+
 - **Bulk Email Sending (Laravel Queues)**
   - Background processing via `SendCampaignEmailJob` with retries and idempotency
   - Pause, resume, cancel pending sends, and retry failed recipients
+
 - **Scheduled Campaigns (Laravel Scheduler)**
   - Schedule, reschedule, and cancel campaigns with timezone-to-UTC conversion
   - Automated `campaigns:process-scheduled` command running every minute
+
 - **Campaign History & Reports**
   - Summary KPIs, campaign history table, progress tracking, and per-recipient status breakdown
 
@@ -36,6 +41,7 @@ A CRM-integrated **Email Marketing Module** built with **Laravel 13**, supportin
 - MySQL / MariaDB or SQLite
 
 ---
+
 ## Installation & Setup
 
 1. **Clone the repository**
@@ -75,34 +81,34 @@ A CRM-integrated **Email Marketing Module** built with **Laravel 13**, supportin
 Open 3 terminals in the project directory:
 
 ```bash
-
 # 1. Web server
-
-
 php artisan serve
 
-
-
 # 2. Queue worker (for bulk email sending)
-
-
 php artisan queue:work
 
-
-
 # 3. Scheduler (for scheduled campaigns)
-
-
 php artisan schedule:work
-
 ```
+
+---
+
+## Admin Login Credentials
+
+Use the following credentials to log in to the application as an administrator:
+
+| Field | Credentials |
+|---|---|
+| **Email Address** | `mohammed@gmail.com` |
+| **Password** | `Shoaib@456` |
+| **Role** | Admin |
+
+**Note:** These are the default admin login credentials provided for testing and demonstration purposes. Please change the password after your first login in a production environment.
 
 ---
 
 ## Testing
 
 ```bash
-
 php artisan test
-
 ```
