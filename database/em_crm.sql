@@ -103,8 +103,8 @@ INSERT INTO `campaign_recipients` (`id`, `campaign_id`, `email`, `name`, `compan
 (15, 8, 'yoga@gmail.com', 'Yoga', 'Yoga & Co', 'csv', NULL, 'delivered', NULL, NULL, 1, '2d290d94b84fbddf7dec54ba4d5d1cd5@gmail.com', '2026-12-02 01:23:19', '2026-12-02 01:23:19', NULL, '2026-12-02 01:23:11', '2026-12-02 01:23:19'),
 (16, 8, 'kalai@gmail.com', 'Kalai', 'Kalai & Co', 'csv', NULL, 'delivered', NULL, NULL, 1, '4f5d99215451b92a6ad80ccdb349f970@gmail.com', '2026-12-02 01:23:19', '2026-12-02 01:23:19', NULL, '2026-12-02 01:23:11', '2026-12-02 01:23:19'),
 (17, 8, 'madhan@gmail.com', 'Madhan', 'Madhan & Co', 'csv', NULL, 'delivered', NULL, NULL, 1, '8dda8e793c6451ae7a6d2089d5e8ba9e@gmail.com', '2026-12-02 01:23:19', '2026-12-02 01:23:19', NULL, '2026-12-02 01:23:11', '2026-12-02 01:23:19'),
-(18, 9, 'viratvignesh10@gmail.com', 'Vignesh', 'Vignesh & Co', 'contact', 6, 'cancelled', NULL, 'The \"tls\" scheme is not supported; supported schemes for mailer \"smtp\" are: \"smtp\", \"smtps\".', 5, NULL, NULL, NULL, NULL, '2026-12-02 01:40:56', '2026-12-02 01:45:01'),
-(19, 10, 'viratvignesh10@gmail.com', 'Vignesh', 'Vignesh & Co', 'contact', 6, 'delivered', NULL, NULL, 6, '0c700fee2cc213fde9dc321e2b113383@gmail.com', '2026-12-02 01:52:22', '2026-12-02 01:52:22', NULL, '2026-12-02 01:45:30', '2026-12-02 01:52:22');
+(18, 9, 'virat@gmail.com', 'Vignesh', 'Vignesh & Co', 'contact', 6, 'cancelled', NULL, 'The \"tls\" scheme is not supported; supported schemes for mailer \"smtp\" are: \"smtp\", \"smtps\".', 5, NULL, NULL, NULL, NULL, '2026-12-02 01:40:56', '2026-12-02 01:45:01'),
+(19, 10, 'virat@gmail.com', 'Vignesh', 'Vignesh & Co', 'contact', 6, 'delivered', NULL, NULL, 6, '0c700fee2cc213fde9dc321e2b113383@gmail.com', '2026-12-02 01:52:22', '2026-12-02 01:52:22', NULL, '2026-12-02 01:45:30', '2026-12-02 01:52:22');
 
 -- --------------------------------------------------------
 
@@ -169,7 +169,7 @@ INSERT INTO `contacts` (`id`, `company_id`, `name`, `email`, `phone`, `company_n
 (3, 1, 'Suresh', 'suresh@gmail.com', NULL, 'SmartTech', NULL, 0, 0, NULL, 1, '2026-12-01 23:42:40', '2026-12-02 00:07:44'),
 (4, 1, 'Swetha', 'swetha@gmail.com', NULL, 'Swetha Foot ware', NULL, 0, 0, NULL, 1, '2026-12-02 00:21:54', '2026-12-02 00:21:54'),
 (5, 2, 'Vignesh', 'vignesh@gmail.com', NULL, 'Vignesh Pvt Ltd', NULL, 0, 0, NULL, 2, '2026-12-02 00:31:44', '2026-12-02 00:31:44'),
-(6, 1, 'Vignesh', 'viratvignesh10@gmail.com', NULL, 'Vignesh & Co', NULL, 0, 0, NULL, 1, '2026-12-02 01:40:28', '2026-12-02 01:40:28');
+(6, 1, 'Vignesh', 'virat@gmail.com', NULL, 'Vignesh & Co', NULL, 0, 0, NULL, 1, '2026-12-02 01:40:28', '2026-12-02 01:40:28');
 
 -- --------------------------------------------------------
 
@@ -221,8 +221,8 @@ INSERT INTO `email_campaigns` (`id`, `company_id`, `email_template_id`, `name`, 
 (6, 1, 5, 'New Announcement', 'New Update', 'Shoaib Pvt Ltd', 'Shoaib@gmail.com', '<p>Hi {{contact_name}}<?php echo e(contact_name); ?>,</p><p>Welcome to <strong><?php echo e(company_name); ?></strong>!</p>', 'completed', NULL, NULL, '2026-12-02 01:16:55', '2026-12-02 01:16:59', 3, 0, 3, 3, 3, 0, 1, '2026-12-02 01:16:09', '2026-12-02 01:16:59'),
 (7, 1, 5, 'New Announcement 2', 'New Update', 'Shoaib Pvt Ltd', 'Shoaib@gmail.com', '<p>Hi <?php echo e(contact_name); ?>,</p><p>Welcome to <strong><?php echo e(company_name); ?></strong>!</p>', 'completed', NULL, NULL, '2026-12-02 01:18:24', '2026-12-02 01:18:26', 1, 0, 1, 1, 1, 0, 1, '2026-12-02 01:18:14', '2026-12-02 01:18:26'),
 (8, 1, 5, 'New Announcement 3', 'New Update', 'Shoaib Pvt Ltd', 'Shoaib@gmail.com', '<p>Hi <?php echo e(contact_name); ?>,</p><p>Welcome to <strong><?php echo e(company_name); ?></strong>!</p>', 'completed', NULL, NULL, '2026-12-02 01:23:17', '2026-12-02 01:23:19', 4, 0, 4, 4, 4, 0, 1, '2026-12-02 01:23:11', '2026-12-02 01:23:19'),
-(9, 1, 1, 'Product Promotion', 'Discover Our New Product!', 'Shoaib Pvt Ltd', 'mohammedshoaibc2@gmail.com', '<h1><strong>Introducing Our New Product!</strong></h1><p>Hello&nbsp;<span style=\"font-size: 0.875rem;\">{{contact_name}}</span><span style=\"font-size: 0.875rem;\">,</span></p><p>We are excited to introduce our latest product from .</p><p>Explore our new features and services today!</p><p>Regards,</p><p>TechNova Solutions Team<br></p>', 'cancelled', NULL, NULL, '2026-12-02 01:41:33', NULL, 1, 0, 0, 0, 0, 0, 1, '2026-12-02 01:40:56', '2026-12-02 01:45:01'),
-(10, 1, 1, 'Product Promotion inbox 2', 'Discover Our New Product!', 'Shoaib Pvt Ltd', 'mohammedshoaibc2@gmail.com', '<h1><strong>Introducing Our New Product!</strong></h1><p>Hello&nbsp;<span style=\"font-size: 0.875rem;\">{{contact_name}}</span><span style=\"font-size: 0.875rem;\">,</span></p><p>We are excited to introduce our latest product from .</p><p>Explore our new features and services today!</p><p>Regards,</p><p>TechNova Solutions Team<br></p>', 'completed', NULL, NULL, '2026-12-02 01:45:36', '2026-12-02 01:52:22', 1, 0, 1, 1, 1, 0, 1, '2026-12-02 01:45:30', '2026-12-02 01:52:22');
+(9, 1, 1, 'Product Promotion', 'Discover Our New Product!', 'Shoaib Pvt Ltd', 'mohammed@gmail.com', '<h1><strong>Introducing Our New Product!</strong></h1><p>Hello&nbsp;<span style=\"font-size: 0.875rem;\">{{contact_name}}</span><span style=\"font-size: 0.875rem;\">,</span></p><p>We are excited to introduce our latest product from .</p><p>Explore our new features and services today!</p><p>Regards,</p><p>TechNova Solutions Team<br></p>', 'cancelled', NULL, NULL, '2026-12-02 01:41:33', NULL, 1, 0, 0, 0, 0, 0, 1, '2026-12-02 01:40:56', '2026-12-02 01:45:01'),
+(10, 1, 1, 'Product Promotion inbox 2', 'Discover Our New Product!', 'Shoaib Pvt Ltd', 'mohammed@gmail.com', '<h1><strong>Introducing Our New Product!</strong></h1><p>Hello&nbsp;<span style=\"font-size: 0.875rem;\">{{contact_name}}</span><span style=\"font-size: 0.875rem;\">,</span></p><p>We are excited to introduce our latest product from .</p><p>Explore our new features and services today!</p><p>Regards,</p><p>TechNova Solutions Team<br></p>', 'completed', NULL, NULL, '2026-12-02 01:45:36', '2026-12-02 01:52:22', 1, 0, 1, 1, 1, 0, 1, '2026-12-02 01:45:30', '2026-12-02 01:52:22');
 
 -- --------------------------------------------------------
 
@@ -472,7 +472,7 @@ CREATE TABLE IF NOT EXISTS `users` (
 --
 
 INSERT INTO `users` (`id`, `company_id`, `name`, `email`, `role`, `permissions`, `is_active`, `email_verified_at`, `password`, `remember_token`, `created_at`, `updated_at`) VALUES
-(1, 1, 'Shoaib', 'mohammedshoaibc2@gmail.com', 'admin', '[\"templates.manage\", \"campaigns.manage\", \"campaigns.send\", \"campaigns.schedule\", \"reports.view\", \"contacts.manage\"]', 1, NULL, '$2y$12$PgKEOWMCumKqRnnxsSPpoOsJjOL8L9/oKLao30z8yRKDw77hDBLIG', NULL, '2026-12-01 23:31:02', '2026-12-01 23:31:02'),
+(1, 1, 'Shoaib', 'mohammed@gmail.com', 'admin', '[\"templates.manage\", \"campaigns.manage\", \"campaigns.send\", \"campaigns.schedule\", \"reports.view\", \"contacts.manage\"]', 1, NULL, '$2y$12$PgKEOWMCumKqRnnxsSPpoOsJjOL8L9/oKLao30z8yRKDw77hDBLIG', NULL, '2026-12-01 23:31:02', '2026-12-01 23:31:02'),
 (2, 2, 'Manikandan', 'Manikandan@gmail.com', 'marketer', '[\"templates.manage\", \"campaigns.manage\", \"campaigns.send\", \"campaigns.schedule\", \"reports.view\", \"contacts.manage\"]', 1, NULL, '$2y$12$e5FSOCqDSMUXCd5IHFisCe3pK0eOpUVKS6ii2/GXfUjZJOJNFoIqq', NULL, '2026-12-02 00:15:04', '2026-12-02 00:15:04'),
 (3, 3, 'Swetha', 'Swetha@gmail.com', 'viewer', '[\"reports.view\"]', 1, NULL, '$2y$12$O5Vfzj96kKNJr789CXdNOO5zi6xiyzIP4ntVkd3T8Q8.rJhmS80RK', NULL, '2026-12-02 00:16:29', '2026-12-02 00:16:29'),
 (4, 1, 'Mohan', 'Mohan@gmail.com', 'viewer', '[\"reports.view\"]', 1, NULL, '$2y$12$mjCoUY9zEE6lCdw5RESLeOQBg8HjZukvGimZxVrwRYq.xTHQtB9zG', NULL, '2026-12-02 00:43:49', '2026-12-02 00:43:49');
